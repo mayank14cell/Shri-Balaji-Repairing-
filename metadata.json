@@ -1,0 +1,6 @@
+{
+  "name": "Shri Balaji Refrigeration Repairing",
+  "description": "Professional repairing and maintenance services for refrigerators, microwaves, and washing machines in Chawani, Chh. Sambhajinagar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
